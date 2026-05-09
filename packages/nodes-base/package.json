@@ -860,7 +860,7 @@
     "rss-parser": "^3.7.0",
     "semver": "^7.5.4",
     "showdown": "^2.0.3",
-    "simple-git": "^3.17.0",
+    "simple-git": "^3.36.0",
     "snowflake-sdk": "^1.6.23",
     "ssh2-sftp-client": "^7.0.0",
     "tmp-promise": "^3.0.2",
