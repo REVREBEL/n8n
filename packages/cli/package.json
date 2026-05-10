@@ -173,7 +173,7 @@
     "raw-body": "^2.5.1",
     "reflect-metadata": "^0.1.13",
     "replacestream": "^4.0.3",
-    "samlify": "^2.8.9",
+    "samlify": "^2.12.0",
     "semver": "^7.5.4",
     "shelljs": "^0.8.5",
     "simple-git": "^3.17.0",
